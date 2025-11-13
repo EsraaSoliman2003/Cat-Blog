@@ -1,0 +1,18 @@
+/* MobileMenu.css */
+@keyframes slide-down {
+  from { transform: translateY(-20%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-10%); opacity: 0; }
+}
+
+.animate-slide-down {
+  animation: slide-down 0.15s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.15s ease-in forwards;
+}
